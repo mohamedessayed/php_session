@@ -19,7 +19,8 @@
 <form action="handler/register.php" method="POST">
     <input type="text" placeholder="username input ..." name="username">
     <input type="email" placeholder="email input ..." name="emailaddress">
-    <input type="password" placeholder="passowed input ..." name="password">
+    <input type="text" placeholder="age input ..." name="age">
+    <input type="text" placeholder="passowed input ..." name="password">
     <button type="submit" name="submit">Search</button>
 </form>
 
